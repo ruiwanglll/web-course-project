@@ -1,0 +1,17 @@
+:root {
+  --c-main: #fff;
+  --c-bg: #f5f5f5;
+  --c-text: #222;
+  --c-primary: #3b82f6;
+}
+/* ===== 暗色版 ===== */
+html.dark {
+  --c-main: #0d0d0d;        /* 几乎纯黑 */
+  --c-bg:   #000000;        /* 纯黑 */
+  --c-text: #e0e0e0;        /* 浅灰，避免纯白刺眼 */
+  --c-border: #222222;      /* 深灰边框 */
+  --c-shadow: rgba(0,0,0,.6);
+}
+[data-theme="red"]   { --c-primary: #ef4444; }
+[data-theme="blue"]  { --c-primary: #3b82f6; }
+[data-theme="green"] { --c-primary: #22c55e; }
